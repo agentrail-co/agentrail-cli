@@ -1,5 +1,9 @@
 # agentrail-cli
 
+> **Migration notice:** Active CLI development and releases are migrating into
+> Agentrail's main open-core repository. New releases will be published from
+> there; this standalone repository will be archived once the cutover is complete.
+
 The Agentrail command line. Sign in once, then use every Agentrail tool —
 competitors, prompts, evaluations, simulation runs, the Brand Vault — from a
 terminal or from an AI coding agent.

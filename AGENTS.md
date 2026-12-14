@@ -3,9 +3,7 @@
 The `agentrail` command, published to npm as `agentrail-cli`. It is a
 connected app of the Agentrail MCP server: it signs in with the OAuth device
 flow and runs the server's tools, so its product commands come from the
-server's tool list and a new tool needs no CLI release. What it must do is
-specified in the Agentrail product spec, `docs/product/agent-interfaces.md`
-§9 in the private `GrowthOS-co/argus` repository.
+server's tool list and a new tool needs no CLI release.
 
 ## Commands
 
