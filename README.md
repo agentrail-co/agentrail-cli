@@ -1,8 +1,9 @@
 # agentrail-cli
 
-> **Migration notice:** Active CLI development and releases are migrating into
-> Agentrail's main open-core repository. New releases will be published from
-> there; this standalone repository will be archived once the cutover is complete.
+> **Migration notice:** Active CLI development and releases have moved to
+> [`agentrail-co/agentrail`](https://github.com/agentrail-co/agentrail/tree/main/cli).
+> New releases are published from there; this standalone repository is kept for
+> `0.2.x` history and will be archived once `0.3.0` is live on npm.
 
 The Agentrail command line. Sign in once, then use every Agentrail tool —
 competitors, prompts, evaluations, simulation runs, the Brand Vault — from a
