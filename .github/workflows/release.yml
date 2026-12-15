@@ -6,8 +6,9 @@ name: Release
 # to this repository and commit. A pre-release (`0.1.0-dev.1`) goes to the
 # `next` tag; a release to `latest`.
 on:
-  push:
-    tags: ['v*']
+  # Tag-triggered releases are disabled while CLI publishing migrates to the
+  # main Agentrail repository.
+  workflow_dispatch:
 
 permissions:
   contents: read
